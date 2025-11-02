@@ -257,12 +257,6 @@ const FounderSection = () => {
 
               {/* CTA Button */}
               <div className="flex flex-wrap gap-4 pt-4">
-                <EnhancedButton size="lg" variant="outline" asChild>
-                  <Link to="/doctors/dr-sanjeev-kumar" className="inline-flex items-center gap-2">
-                    <User className="h-5 w-5" />
-                    View Profile
-                  </Link>
-                </EnhancedButton>
               </div>
             </div>
 
